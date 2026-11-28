@@ -386,3 +386,15 @@ catalogs, with the same AI-assisted origin and no native-speaker review.
 ## PhotoCraft workspace recovery
 
 The two panel layout recovery messages were migrated from PhotoCraft commit `786d033ec` for `ar`, `cs`, `da`, `de`, `el`, `es`, `fi`, `fr`, `hi`, `hu`, `id`, `it`, `ja`, `ko`, `nb`, `nl`, `pl`, `pt-br`, `ru`, `sv`, `tr`, `uk`, `vi`, `zh-hans`, `zh-hant`. The sentence break and the Russian wording were edited with Codex assistance. No native-speaker review is recorded.
+
+## Slovak PdfCraft interface
+
+The Slovak PdfCraft catalog was written with AI assistance from PdfCraft's English
+interface and command labels. Matching terms follow the existing Slovak WordCraft
+catalog where the meanings agree. No native-speaker review has been recorded.
+
+## Slovak PhotoCraft interface
+
+The Slovak PhotoCraft translations were written with AI assistance from the app’s English
+interface. The Slovak WordCraft and PdfCraft catalogs supplied terminology for shared
+meanings. No native-speaker review has been recorded.
